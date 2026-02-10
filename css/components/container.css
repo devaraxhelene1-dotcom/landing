@@ -1,0 +1,22 @@
+.container {
+  width: 900px;
+  margin: auto;
+  font-family: 'poppins', sans-serif;
+}
+
+.btn_yellow {
+    display: inline-block;
+    background-color: #FAB95B;
+    padding: 16px 36px;
+    border-radius: 50px;
+    color: white;
+}
+.btn_yellow a {
+  color: white;
+}
+
+
+.container h2 {
+  color: orange;
+  text-align: center;
+}

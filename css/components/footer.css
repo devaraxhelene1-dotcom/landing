@@ -1,0 +1,35 @@
+.footer {
+  background-color: #FAB95B;
+  padding: 20px 40px;
+  border-top: 1px solid #eee;
+
+}
+
+.footer p {
+  font-family: 'poppins', sans-serif;
+  color: white;
+
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.list_inline {
+     list-style: none;
+    padding-left: 0px;
+    display: flex;
+}
+
+li {
+  display: inline-block;
+  width: 60px;
+  font-size: 30px;
+}
+
+.reseaux_sociaux{
+  color: white;
+}
